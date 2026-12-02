@@ -1,6 +1,10 @@
-__pycache__/
-*.py[cod]
 .venv/
+.venv-cpu/
+__pycache__/
 .pytest_cache/
 results/
 backups/
+.uv-cache/
+*.py[cod]
+torchinductor_*/
+/config.reynolds_sweep.tmp

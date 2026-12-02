@@ -1,0 +1,57 @@
+{
+  "source": "../cylinder_uniform_20261012_simple",
+  "files": {
+    ".gitignore": {
+      "sha256": "7d6df9d04aebb1ba00aeeade8635dfa49dc6b8f6e007176bd794d8c002412d69",
+      "bytes": 32
+    },
+    "config.py": {
+      "sha256": "7ccf16534e0d03a89758857b4ca221a65bce4a0b6153719ba942675211504cfd",
+      "bytes": 1217
+    },
+    "cylinder_lbm.py": {
+      "sha256": "14f18b146143f09ac1ea39423722adf36d4ba190868390fb4bbe8cc8921cebcd",
+      "bytes": 2031
+    },
+    "force_stats.py": {
+      "sha256": "e37fa474b485109799338e05a9d0465013e7ed7fc42b197612535b29611faffa",
+      "bytes": 8906
+    },
+    "make_gif.py": {
+      "sha256": "41c64d84a69307530bef89691c6c20665e32712640aa31d27263fdfa052e0ad8",
+      "bytes": 2248
+    },
+    "plot_layout.py": {
+      "sha256": "b9d8638404f7f65c32869440746ad08f50d85dfd2fc95bfb536f47289dff3a57",
+      "bytes": 4245
+    },
+    "postprocess.py": {
+      "sha256": "bf2e817958bde17b06c81540ee5020c0c6cb02727cfef7687932bd52adc83f06",
+      "bytes": 4612
+    },
+    "README.md": {
+      "sha256": "92bee1ae50c523f472adea36bf91e698e4d50b0152b0905b658eea24c187d360",
+      "bytes": 7743
+    },
+    "requirements.txt": {
+      "sha256": "5c8215e1d597dbc1b1effb46c261014195db9d51c566b980afb6295604a57e6c",
+      "bytes": 50
+    },
+    "solver.py": {
+      "sha256": "ea2d243aa2847f6d594ff16a85f0ac332f4666c150a50032e01d5dab54b4e474",
+      "bytes": 8499
+    },
+    "source_hashes.json": {
+      "sha256": "290dd7a01aaf63fa52e0723f2b617efa7e2536326e069b3f0710b517c311cbca",
+      "bytes": 23233
+    },
+    "tests/test_force_stats.py": {
+      "sha256": "552c5a47de3b6e41160c7a0ae11b27cb48979d791ad3cf395cd1dfdc86665b17",
+      "bytes": 3137
+    },
+    "tests/test_solver.py": {
+      "sha256": "fb749ff5a3624408eb0e0f8d9d006f0d0a9a549d97d085b58fcf183c51a95566",
+      "bytes": 8968
+    }
+  }
+}

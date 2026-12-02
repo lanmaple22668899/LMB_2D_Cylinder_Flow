@@ -1,0 +1,2 @@
+# Preserve the exact bytes checked by source_manifest.json.
+/original/** -text
